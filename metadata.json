@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Prompts",
+  "description": "A professional, AI-powered creative prompt generator utilizing Google Gemini to craft detailed image generation descriptions.",
+  "requestFramePermissions": []
+}
